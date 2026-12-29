@@ -28,6 +28,7 @@
   </tr>
 </table>
 </div>
+
 I build practical software with a focus on clear user experiences, useful automation, and maintainable code. My projects span full-stack web applications, AI-assisted education tools, secure document sharing, and developer-focused learning projects.
 
 ## What I build
