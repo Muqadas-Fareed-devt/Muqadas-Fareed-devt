@@ -8,7 +8,6 @@
   <a href="https://github.com/Muqadas-Fareed-devt/My-Portfolio"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio repository" /></a>
 </div>
 
-<img src="assets/banner.svg" width="100%" alt="" />
 
 ## About me
 
