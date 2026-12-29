@@ -8,57 +8,75 @@
   <a href="https://github.com/Muqadas-Fareed-devt/My-Portfolio"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio repository" /></a>
 </div>
 
+## Profile snapshot
 
-## About me
+```yaml
+name: Muqadas Fareed
+role: Full-Stack Developer & AI Enthusiast
+focus:
+  - Responsive web applications
+  - Python and Django projects
+  - React and TypeScript interfaces
+  - Practical AI-powered tools
+status: open to learning and collaboration
+```
 
-I'm a full-stack developer and AI enthusiast who enjoys turning ideas into useful, polished applications. I work across frontend development, Python projects, databases, and AI-powered experiences.
+I build practical software with a focus on clear user experiences, useful automation, and maintainable code. My projects span full-stack web applications, AI-assisted education tools, secure document sharing, and developer-focused learning projects.
 
-- Building responsive web applications and practical developer tools
-- Exploring AI-assisted products and full-stack systems
-- Improving code quality, usability, and project documentation
-- Open to learning, collaboration, and software development opportunities
+## What I build
+
+| Area | Selected work |
+| --- | --- |
+| AI and education | [TaleemGO](https://github.com/Muqadas-Fareed-devt/TaleemGO), [StudyAI](https://github.com/Muqadas-Fareed-devt/Student-Study-Assistant) |
+| Full-stack web apps | [LuxeShop](https://github.com/Muqadas-Fareed-devt/full-stack-e-commerce-website), [Book Search App](https://github.com/Muqadas-Fareed-devt/book-search-app) |
+| Privacy and security | [Passli](https://github.com/Muqadas-Fareed-devt/passli) |
+| Python fundamentals | [Expense Tracker](https://github.com/Muqadas-Fareed-devt/Expense-tracker) |
 
 ## Tech stack
 
 <div align="center">
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 </div>
 
 ## Featured projects
 
 ### [TaleemGO](https://github.com/Muqadas-Fareed-devt/TaleemGO)
-An AI-assisted education project designed to make student learning and university resources more accessible.
 
-### [Full-Stack E-Commerce Website](https://github.com/Muqadas-Fareed-devt/full-stack-e-commerce-website)
-A full-stack web application demonstrating product, user, and shopping workflows.
+A WhatsApp assistant for a university LMS. Students can ask about attendance, assignments, grades, lecture files, summaries, and quizzes in natural language.
 
-### [Student Study Assistant](https://github.com/Muqadas-Fareed-devt/Student-Study-Assistant)
-A student-focused application built around study support and productivity.
+### [Passli](https://github.com/Muqadas-Fareed-devt/passli)
+
+A privacy-first Django document vault and ephemeral sharing platform using time-gated cryptographic share passes.
+
+### [LuxeShop — Full-Stack E-Commerce](https://github.com/Muqadas-Fareed-devt/full-stack-e-commerce-website)
+
+A Django and Bootstrap e-commerce application with authentication, product search, cart and checkout flows, order history, and an admin dashboard.
+
+### [StudyAI — Student Study Assistant](https://github.com/Muqadas-Fareed-devt/Student-Study-Assistant)
+
+An AI-powered study platform for PDF chat, summaries, quizzes, flashcards, essay support, translation, and study planning.
 
 ### [Book Search App](https://github.com/Muqadas-Fareed-devt/book-search-app)
-A frontend project for searching and exploring books through a clean user interface.
 
-### [Expense Tracker](https://github.com/Muqadas-Fareed-devt/Expense-tracker)
-A practical application for tracking expenses and organizing personal finances.
+A React and TypeScript app using the Open Library API, with search, book details, favourites, routing, and local storage.
 
 ## Current focus
 
-- Full-stack web development
-- React and modern JavaScript applications
-- Python and AI-powered tools
-- Better testing, documentation, and deployment workflows
+- Building complete, responsive web applications
+- Improving React, TypeScript, Python, and Django projects
+- Exploring useful AI features for education and productivity
+- Writing clearer documentation and more maintainable code
 
 ## GitHub activity
 
@@ -67,9 +85,17 @@ A practical application for tracking expenses and organizing personal finances.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muqadas-Fareed-devt&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Muqadas-Fareed-devt&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Muqadas-Fareed-devt&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph" width="100%" />
+</div>
+
 ## Let's connect
 
-If you are interested in collaborating on web applications, AI tools, or open-source projects, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/muqadas-fareed-24a07837/).
+Interested in collaborating on web applications, AI tools, or open-source projects? Connect with me on [LinkedIn](https://www.linkedin.com/in/muqadas-fareed-24a07837/).
 
 <div align="center">
 
