@@ -10,17 +10,24 @@
 
 ## Profile snapshot
 
-```yaml
-name: Muqadas Fareed
-role: Full-Stack Developer & AI Enthusiast
-focus:
-  - Responsive web applications
-  - Python and Django projects
-  - React and TypeScript interfaces
-  - Practical AI-powered tools
-status: open to learning and collaboration
-```
-
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Role</strong><br />
+      Full-Stack Developer<br />&amp; AI Enthusiast
+    </td>
+    <td align="center" width="34%">
+      <strong>Focus</strong><br />
+      Web Applications<br />Python · Django · React · TypeScript
+    </td>
+    <td align="center" width="33%">
+      <strong>Status</strong><br />
+      Open to learning<br />and collaboration
+    </td>
+  </tr>
+</table>
+</div>
 I build practical software with a focus on clear user experiences, useful automation, and maintainable code. My projects span full-stack web applications, AI-assisted education tools, secure document sharing, and developer-focused learning projects.
 
 ## What I build
